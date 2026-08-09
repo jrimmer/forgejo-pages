@@ -1,0 +1,18 @@
+# Example forgejo-pages config file.
+# Pass with: forgejo-pages --config /etc/forgejo-pages.toml
+# Env vars (FORGEJO_PAGES_*) override these values.
+
+# Where Forgejo stores bare repos: <repo_root>/<owner>/<repo>.git
+repo_root = "/var/lib/forgejo/data/forgejo-repositories"
+
+# The directory inside each repo that is served.
+pages_dir = "pages"
+
+# Bind address/port. Keep on loopback and put a reverse proxy in front.
+listen = "127.0.0.1:8088"
+
+# How long to cache a resolved file (0 disables caching).
+cache_ttl = "30s"
+
+# Repo name suffix for user/org pages (<owner>.forgejo).
+user_repo_suffix = ".forgejo"

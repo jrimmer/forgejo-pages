@@ -1,0 +1,7 @@
+# Binaries
+/forgejo-pages
+*.exe
+
+# Go
+*.test
+*.out

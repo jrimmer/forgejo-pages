@@ -1,0 +1,17 @@
+[Unit]
+Description=Forgejo Pages server (serves pages/ from bare repos)
+After=network.target
+
+[Service]
+Type=simple
+User=git
+Group=git
+Environment=FORGEJO_PAGES_REPO_ROOT=/var/lib/forgejo/data/forgejo-repositories
+Environment=FORGEJO_PAGES_DIR=pages
+Environment=FORGEJO_PAGES_LISTEN=127.0.0.1:8088
+ExecStart=/opt/forgejo-pages/forgejo-pages
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
