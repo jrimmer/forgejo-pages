@@ -14,7 +14,7 @@ jobs:
           fetch-depth: 0
       - name: Push to GitHub mirror
         run: |
-          git remote add github "https://x-access-token:${GITHUB_MIRROR_TOKEN}@github.com/jrimmer/forgejo-pages.git"
+          git remote add github "https://x-access-token:${MIRROR_TOKEN}@github.com/jrimmer/forgejo-pages.git"
           git push -f github main
         env:
-          GITHUB_MIRROR_TOKEN: ${{ secrets.GITHUB_MIRROR_TOKEN }}
+          MIRROR_TOKEN: ${{ secrets.MIRROR_TOKEN }}
